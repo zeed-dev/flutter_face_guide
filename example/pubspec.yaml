@@ -1,0 +1,23 @@
+name: flutter_face_guide_example
+description: Example app for flutter_face_guide.
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.10.5+9
+  flutter_face_guide:
+    path: ../
+  flutter_face_guide_mlkit:
+    path: ../adapters/flutter_face_guide_mlkit
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,28 @@
+name: flutter_face_guide
+description: "Guided face capture flow for Flutter with alignment states and lightweight quality checks."
+version: 0.1.0
+homepage: https://github.com/zeed-dev/flutter_face_guide
+repository: https://github.com/zeed-dev/flutter_face_guide
+issue_tracker: https://github.com/zeed-dev/flutter_face_guide/issues
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+  flutter: ">=1.17.0"
+
+topics:
+  - selfie
+  - kyc
+  - onboarding
+  - face
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: false
